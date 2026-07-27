@@ -51,6 +51,7 @@ I'm currently focused on:
 - https://github.com/susruthreddyyy/FootballGame
 - https://github.com/susruthreddyyy/SudokuGameSR
 - https://github.com/susruthreddyyy/TicTacToe
+- https://github.com/susruthreddyyy/SnakeDoodle
 
 🤖 More AI and Python projects coming soon...
 
